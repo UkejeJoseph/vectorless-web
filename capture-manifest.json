@@ -1,0 +1,217 @@
+[
+  {
+    "path": "/",
+    "source": "https://vectorless.store/",
+    "source_sha256": "0de20f9fe48d9c87d62b0c9c8a4cffed569b6aff3bf7aaca8b6f126236010db2"
+  },
+  {
+    "path": "/closing",
+    "source": "https://vectorless.store/closing",
+    "source_sha256": "fbeb43731f77e94ef8ddc8e80c2a88a6964adcc5850440ba07dfd96f44f3b400"
+  },
+  {
+    "path": "/proof",
+    "source": "https://vectorless.store/proof",
+    "source_sha256": "d816259711f6f7af1ec549b4d532a4662d2f2dd1531db2ff95754abf27762f8d"
+  },
+  {
+    "path": "/whitepaper",
+    "source": "https://vectorless.store/whitepaper",
+    "source_sha256": "93b87af21278bb94808792f1d57fcd70f2160cbb4c68458fb5c5bf80d2eb26cf"
+  },
+  {
+    "path": "/privacy",
+    "source": "https://vectorless.store/privacy",
+    "source_sha256": "a0bb4acb74ed7cb33d49790d3d94860ea793f6463af1d119553f891adc38f1bd"
+  },
+  {
+    "path": "/terms",
+    "source": "https://vectorless.store/terms",
+    "source_sha256": "e1b9a2b1ae749972d8bf396e93d9f6f35cb04fa8d8c9b31f5ad9c102c7a40fc3"
+  },
+  {
+    "path": "/docs/mcp",
+    "source": "https://vectorless.store/docs/mcp",
+    "source_sha256": "a3fe4495a3aa56ecc6e36f1857edd5a627c4340b7da8ffd0eae4c18103b9873a"
+  },
+  {
+    "path": "/_next/static/chunks/3464-033838030032eb07.js",
+    "source": "https://vectorless.store/_next/static/chunks/3464-033838030032eb07.js",
+    "source_sha256": "8190c243538b2f5251883433773d908db8d9af090e7a4db9fea562735eb42649"
+  },
+  {
+    "path": "/_next/static/chunks/3958-3c7080c54d9be63d.js",
+    "source": "https://vectorless.store/_next/static/chunks/3958-3c7080c54d9be63d.js",
+    "source_sha256": "e7fc9be85e6386b62e11fc030016be22c2f7a63899cb4c36df81cf8e88e169e9"
+  },
+  {
+    "path": "/_next/static/chunks/7535-4893fcb621701f0e.js",
+    "source": "https://vectorless.store/_next/static/chunks/7535-4893fcb621701f0e.js",
+    "source_sha256": "c9500480a7ea2f5d1ea090d73c22f6d3e56a6477c60d76ac525587d6974b5798"
+  },
+  {
+    "path": "/_next/static/chunks/8702-48df3922fc33f31c.js",
+    "source": "https://vectorless.store/_next/static/chunks/8702-48df3922fc33f31c.js",
+    "source_sha256": "ef9c44190c61ab870dab6f9a07b1ef8335577994879667cc909a5e9411c3fbbb"
+  },
+  {
+    "path": "/_next/static/chunks/8746-7c031876c89be972.js",
+    "source": "https://vectorless.store/_next/static/chunks/8746-7c031876c89be972.js",
+    "source_sha256": "0f782d8ffbd2202d39570e4b1b876ac6f5b49bbd7e8a9e53d468f10d20096e79"
+  },
+  {
+    "path": "/_next/static/chunks/9239-7ce5870a714d3303.js",
+    "source": "https://vectorless.store/_next/static/chunks/9239-7ce5870a714d3303.js",
+    "source_sha256": "17725110d55ed5230d01d8ebec162260f47554129e40a8f4c394b8c492029c4f"
+  },
+  {
+    "path": "/_next/static/chunks/app/(auth)/layout-9fa8a39d2ded880d.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(auth)/layout-9fa8a39d2ded880d.js",
+    "source_sha256": "0256f38f8859b1875becd2037345639096b5747f43100aab8c69d5fb3d233ddd"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/closing/page-31f5a50fbadea882.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/closing/page-31f5a50fbadea882.js",
+    "source_sha256": "564d3ac1998f244050496364693bf41cec3242f21892ef344d40519eea30cec9"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/docs/mcp/page-068b3dfd2f5cfc4c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/docs/mcp/page-068b3dfd2f5cfc4c.js",
+    "source_sha256": "aacfb6778d5acd0847a7f9d9631b3f962a70a18377a354b9e44f9fb2ae9006a2"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/page-87974d1e43554cb7.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/page-87974d1e43554cb7.js",
+    "source_sha256": "ee7771aa7f5893da259d453ad063736afa4767ab38b2cbb8e1896b97f16e5298"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/privacy/page-068b3dfd2f5cfc4c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/privacy/page-068b3dfd2f5cfc4c.js",
+    "source_sha256": "aacfb6778d5acd0847a7f9d9631b3f962a70a18377a354b9e44f9fb2ae9006a2"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/proof/page-068b3dfd2f5cfc4c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/proof/page-068b3dfd2f5cfc4c.js",
+    "source_sha256": "aacfb6778d5acd0847a7f9d9631b3f962a70a18377a354b9e44f9fb2ae9006a2"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/terms/page-068b3dfd2f5cfc4c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/terms/page-068b3dfd2f5cfc4c.js",
+    "source_sha256": "aacfb6778d5acd0847a7f9d9631b3f962a70a18377a354b9e44f9fb2ae9006a2"
+  },
+  {
+    "path": "/_next/static/chunks/app/(marketing)/whitepaper/page-068b3dfd2f5cfc4c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/(marketing)/whitepaper/page-068b3dfd2f5cfc4c.js",
+    "source_sha256": "aacfb6778d5acd0847a7f9d9631b3f962a70a18377a354b9e44f9fb2ae9006a2"
+  },
+  {
+    "path": "/_next/static/chunks/app/layout-04aa3008d69e692c.js",
+    "source": "https://vectorless.store/_next/static/chunks/app/layout-04aa3008d69e692c.js",
+    "source_sha256": "051f5ff3a3d2b3d5b4989e6eeb3cc32cf2083b451e8b69f4d6835af899392234"
+  },
+  {
+    "path": "/_next/static/chunks/bdbc5c9a-9b81fbc186e28adc.js",
+    "source": "https://vectorless.store/_next/static/chunks/bdbc5c9a-9b81fbc186e28adc.js",
+    "source_sha256": "d4713af4410c98760a41a5d66b320611a503c5707358ab2225753394d3b206d9"
+  },
+  {
+    "path": "/_next/static/chunks/e809d3ec-ab6a89707126525b.js",
+    "source": "https://vectorless.store/_next/static/chunks/e809d3ec-ab6a89707126525b.js",
+    "source_sha256": "69df6030da2ad5af44c3b6abc697fbb5b38df1b8e170b346b631cff46bc20d00"
+  },
+  {
+    "path": "/_next/static/chunks/main-app-7a00b254669c9c06.js",
+    "source": "https://vectorless.store/_next/static/chunks/main-app-7a00b254669c9c06.js",
+    "source_sha256": "e746ed815fcfa8ed3cfaa245249fea5a7abcb3b23a4b30491435ddae1171b0bf"
+  },
+  {
+    "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "source": "https://vectorless.store/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "source_sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+  },
+  {
+    "path": "/_next/static/chunks/webpack-3bd2c779e7901c29.js",
+    "source": "https://vectorless.store/_next/static/chunks/webpack-3bd2c779e7901c29.js",
+    "source_sha256": "829647a1742a70ba07eedb01a192360891ed3a0e1d32fa78d6a6288e78e458be"
+  },
+  {
+    "path": "/_next/static/css/3d7e9df1d4f05091.css",
+    "source": "https://vectorless.store/_next/static/css/3d7e9df1d4f05091.css",
+    "source_sha256": "8bda47dc62528248d29b325d40c7b17006930656210d132fa9caf321b016b85c"
+  },
+  {
+    "path": "/_next/static/css/72d43f981c463ab5.css",
+    "source": "https://vectorless.store/_next/static/css/72d43f981c463ab5.css",
+    "source_sha256": "c0e8df16968b2fc4dd775932db72849678e66b58065fa9ba74b9980a550d22b8"
+  },
+  {
+    "path": "/_next/static/css/aff6bb2f68cbaeaf.css",
+    "source": "https://vectorless.store/_next/static/css/aff6bb2f68cbaeaf.css",
+    "source_sha256": "3eade9bafc6e5959244a47de75285712326d72d7fd662f3b195952e1840fcccd"
+  },
+  {
+    "path": "/_next/static/media/22a5144ee8d83bca-s.p.woff2",
+    "source": "https://vectorless.store/_next/static/media/22a5144ee8d83bca-s.p.woff2",
+    "source_sha256": "9b6f5ff45b278c744b5f379a2c4ecbaf858a842b8eaf82ac8d21b699ca16c608"
+  },
+  {
+    "path": "/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
+    "source": "https://vectorless.store/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
+    "source_sha256": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b"
+  },
+  {
+    "path": "/_next/static/media/e6099e249fd938cc-s.p.woff2",
+    "source": "https://vectorless.store/_next/static/media/e6099e249fd938cc-s.p.woff2",
+    "source_sha256": "60c06664b5a95c7de6cc3e00d1f9034d78bd1e40b564016b241674449a067d4d"
+  },
+  {
+    "path": "/_next/static/media/013b72fa676f92e0-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/013b72fa676f92e0-s.woff2",
+    "source_sha256": "e27f657e38d52887baa3b6b2f812bef93dfdd356f0810e40edd4ee284cc7e9f6"
+  },
+  {
+    "path": "/_next/static/media/2b5b02fc7e511755-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/2b5b02fc7e511755-s.woff2",
+    "source_sha256": "745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923"
+  },
+  {
+    "path": "/_next/static/media/35f3de0ebb1cfc70-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/35f3de0ebb1cfc70-s.woff2",
+    "source_sha256": "a8c4bd7cd7073180e740d2d83a616b5cb0845579b73207eeafeae8532e70c901"
+  },
+  {
+    "path": "/_next/static/media/65f03d54ccadf4a8-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/65f03d54ccadf4a8-s.woff2",
+    "source_sha256": "d67e4a94ba498635f764ddca7d1ec4271f5642f032eb24b426764480f66f8497"
+  },
+  {
+    "path": "/_next/static/media/9766a7e9e2e0ad5a-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/9766a7e9e2e0ad5a-s.woff2",
+    "source_sha256": "6129fc8571c3e0cb0a4c41f5160c974a843b055009dc4ad8858bd808e18a2d86"
+  },
+  {
+    "path": "/_next/static/media/aa016aab0e6d1295-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/aa016aab0e6d1295-s.woff2",
+    "source_sha256": "58a6b173d5ca1dec92166ea3c6cb1a84a4144556d10928ac14e8e6b40e4787bd"
+  },
+  {
+    "path": "/_next/static/media/b66cf8e69499582a-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/b66cf8e69499582a-s.woff2",
+    "source_sha256": "f689f638f29fff460a2d5749edb5d5c38d7bef0389f32032d871f23fc6ebb008"
+  },
+  {
+    "path": "/_next/static/media/b9408752a0c24fb9-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/b9408752a0c24fb9-s.woff2",
+    "source_sha256": "75b3bedbebc35f347c0ae3b416aa871941555357e7b0f83767eb5987875589ed"
+  },
+  {
+    "path": "/_next/static/media/e038a29029a234f2-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/e038a29029a234f2-s.woff2",
+    "source_sha256": "16e1d48b6dd29eb240aec5db36184eb182933c082cd43de7f35af686d58087d2"
+  },
+  {
+    "path": "/_next/static/media/f639721981034f88-s.woff2",
+    "source": "https://vectorless.store/_next/static/media/f639721981034f88-s.woff2",
+    "source_sha256": "b7a545bbb08256bd809f11cfe66d88da3e22d169ea4407737b1ef0ec1ed3d791"
+  }
+]
