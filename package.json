@@ -1,0 +1,11 @@
+{
+  "name": "joseph-vectorless-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Owner-requested reconstruction of the public Vectorless website",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
