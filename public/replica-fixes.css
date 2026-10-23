@@ -1,0 +1,4 @@
+/* Preserve the reference layout while containing off-canvas visual effects. */
+@media (max-width: 640px) {
+  html, body { overflow-x: clip; }
+}
